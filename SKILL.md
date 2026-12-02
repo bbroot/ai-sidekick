@@ -6,6 +6,10 @@ description: |
   记忆系统（Memory）、安全防护、技能管理、工作流串联、Token 优化等全生命周期管理。
   当用户说"调教龙虾"、"配置 AI"、"训练 AI"、"设置 AI 行为"、"管理记忆"、"安全设置"、"优化 AI"
   或任何涉及 OpenClaw Agent 个性化配置、行为规则编写、记忆持久化、安全加固的需求时触发。
+display_name: "AI 搭档调教"
+display_name_en: "AI Sidekick"
+description_zh: "OpenClaw AI 员工（龙虾）全配置技能包，覆盖人设、用户画像、记忆系统、安全防护、技能管理与工作流串联。"
+description_en: "A complete configuration skill for OpenClaw AI agents: persona, user profile, memory systems, security, skill management and workflow orchestration."
 ---
 
 # 调教龙虾 · OpenClaw Agent 全配置手册
